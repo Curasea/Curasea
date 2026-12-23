@@ -10,6 +10,9 @@
 ## **当前运行模式**
 
 > Curasea 版本：PoC
+> 
 > 当前使用的 Agent 引擎：Goose
+> 
 > 模型 ID：deepseek-v4.1-flash-12 cur
+> 
 > 运行模式：人工监督、日志审计
